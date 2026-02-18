@@ -1,0 +1,1497 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="color-scheme" content="dark light" />
+  <title>Ombeni Aidani — Software Engineer & Systems Architect | CV</title>
+  <meta name="description" content="Ombeni Aidani — Software Engineer and Systems Architect from Dar es Salaam, Tanzania. Building multi-tenant education platforms (CampusMaster, OSIM) serving 40+ institutions, banking integrations (NBC, CRDB, MKCB, TCB), Sage 300/200 accounting bridges, and production infrastructure. Go, Laravel, React, PostgreSQL, Kubernetes." />
+  <meta name="keywords" content="Ombeni Aidani Uhahula, Ombeni Aidani, Software Engineer, Systems Architect, Tanzania, Dar es Salaam, Go, Golang, Laravel, Filament, React, TypeScript, Kubernetes, Docker, CampusMaster, OSIM, Education ERP, Banking Integrations, Sage 300, NMB, CRDB, NBC, TCB, PBZ, Multi-tenant SaaS, PostgreSQL, DevOps" />
+  <meta name="author" content="Ombeni Aidani" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://example.com/cv" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Ombeni Aidani — Software Engineer & Systems Architect" />
+  <meta property="og:description" content="Software Engineer building multi-tenant education platforms serving 40+ institutions, banking integrations, and production infrastructure. Go, Laravel, React, Kubernetes." />
+  <meta property="og:url" content="https://example.com/cv" />
+  <meta property="og:site_name" content="Ombeni Aidani CV" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="profile:first_name" content="Ombeni" />
+  <meta property="profile:last_name" content="Uhahula" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Ombeni Aidani — Software Engineer & Systems Architect" />
+  <meta name="twitter:description" content="Software Engineer building multi-tenant education platforms serving 40+ institutions, banking integrations, and production infrastructure." />
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Ombeni Aidani Uhahula",
+    "jobTitle": "Software Engineer & Systems Architect",
+    "url": "https://example.com/cv",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dar es Salaam",
+      "addressCountry": "TZ"
+    },
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Rayomi Technology"
+    },
+    "alumniOf": {
+      "@type": "EducationalOrganization",
+      "name": "Dar es Salaam Institute of Technology (DIT)"
+    },
+    "knowsAbout": ["Go", "Laravel", "React", "TypeScript", "PostgreSQL", "MySQL", "Kubernetes", "Docker", "Nginx", "Banking Integrations", "Sage 300", "Multi-tenant SaaS", "Education ERP"],
+    "description": "Software Engineer and Systems Architect building multi-tenant education platforms serving 40+ institutions across Tanzania, banking integrations, and production infrastructure."
+  }
+  </script>
+  <style>
+    /* =========================
+       Ombeni Aidani — Interactive CV
+       Single-file HTML + CSS + JS
+       Host anywhere (Netlify, GitHub Pages, Vercel, shared hosting)
+       ========================= */
+
+    :root{
+      --bg: #0b1020;
+      --panel: rgba(255,255,255,.06);
+      --panel2: rgba(255,255,255,.09);
+      --text: rgba(255,255,255,.92);
+      --muted: rgba(255,255,255,.68);
+      --faint: rgba(255,255,255,.45);
+      --border: rgba(255,255,255,.12);
+      --shadow: 0 18px 45px rgba(0,0,0,.35);
+      --accent: #7c5cff;
+      --accent2:#2de2e6;
+      --good:#38d39f;
+      --warn:#ffcc66;
+      --bad:#ff5c7a;
+
+      --radius: 18px;
+      --radius2: 26px;
+      --max: 1100px;
+
+      --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      --sans: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
+    }
+
+    [data-theme="light"]{
+      --bg: #f6f7fb;
+      --panel: rgba(0,0,0,.04);
+      --panel2: rgba(0,0,0,.06);
+      --text: rgba(0,0,0,.86);
+      --muted: rgba(0,0,0,.62);
+      --faint: rgba(0,0,0,.42);
+      --border: rgba(0,0,0,.10);
+      --shadow: 0 14px 40px rgba(0,0,0,.12);
+      --accent: #5b5cff;
+      --accent2:#0fb9b1;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family:var(--sans);
+      background:
+        radial-gradient(1200px 700px at 15% 0%, rgba(124,92,255,.35), transparent 60%),
+        radial-gradient(900px 600px at 90% 10%, rgba(45,226,230,.18), transparent 55%),
+        radial-gradient(800px 700px at 55% 95%, rgba(124,92,255,.14), transparent 55%),
+        var(--bg);
+      color:var(--text);
+      letter-spacing:.2px;
+    }
+    a{color:inherit; text-decoration:none}
+    .wrap{max-width:var(--max); margin:0 auto; padding:28px 18px 120px}
+    .topbar{
+      position:sticky; top:0; z-index:50;
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      background: linear-gradient(to bottom, rgba(0,0,0,.35), rgba(0,0,0,0));
+      padding:14px 0 8px;
+    }
+    [data-theme="light"] .topbar{
+      background: linear-gradient(to bottom, rgba(255,255,255,.75), rgba(255,255,255,0));
+    }
+    .topbar-inner{
+      max-width:var(--max); margin:0 auto; padding:0 18px;
+      display:flex; align-items:center; gap:12px; justify-content:space-between;
+    }
+    .brand{
+      display:flex; align-items:center; gap:12px;
+      min-width:240px;
+    }
+    .avatar{
+      width:64px; height:64px; border-radius:16px;
+      object-fit:cover;
+      background:
+        radial-gradient(24px 24px at 30% 30%, rgba(255,255,255,.28), transparent 60%),
+        linear-gradient(135deg, rgba(124,92,255,.95), rgba(45,226,230,.75));
+      box-shadow: var(--shadow);
+      border:1px solid rgba(255,255,255,.18);
+    }
+    [data-theme="light"] .avatar{border:1px solid rgba(0,0,0,.12)}
+    .brand h1{
+      margin:0;
+      font-size:14px;
+      line-height:1.2;
+      letter-spacing:.6px;
+      text-transform:uppercase;
+    }
+    .brand .sub{
+      font-size:12px;
+      color:var(--muted);
+      margin-top:2px;
+    }
+
+    .actions{display:flex; align-items:center; gap:10px}
+    .btn{
+      display:inline-flex; align-items:center; gap:10px;
+      padding:10px 12px;
+      border-radius: 14px;
+      background: var(--panel);
+      border:1px solid var(--border);
+      box-shadow: 0 8px 22px rgba(0,0,0,.18);
+      cursor:pointer;
+      user-select:none;
+      transition: transform .15s ease, background .15s ease, border-color .15s ease;
+      font-size:13px;
+      color:var(--text);
+    }
+    .btn:hover{transform: translateY(-1px); background: var(--panel2)}
+    .btn:active{transform: translateY(0px) scale(.99)}
+    .btn .dot{
+      width:10px; height:10px; border-radius:50%;
+      background: linear-gradient(135deg, var(--accent), var(--accent2));
+      box-shadow: 0 0 0 3px rgba(124,92,255,.18);
+    }
+    .btn.secondary .dot{background: linear-gradient(135deg, var(--good), var(--accent2)); box-shadow:0 0 0 3px rgba(56,211,159,.16)}
+    .btn.small{padding:9px 10px; font-size:12px}
+
+    /* Navbar pills */
+    .nav{
+      display:flex; gap:10px; flex-wrap:wrap; justify-content:center;
+      margin:18px 0 6px;
+    }
+    .pill{
+      padding:10px 12px;
+      border-radius:999px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      color:var(--muted);
+      font-size:13px;
+      cursor:pointer;
+      transition: .15s ease;
+      display:inline-flex; align-items:center; gap:8px;
+    }
+    .pill:hover{background: var(--panel2); color:var(--text)}
+    .pill.active{
+      background: linear-gradient(135deg, rgba(124,92,255,.22), rgba(45,226,230,.10));
+      color:var(--text);
+      border-color: rgba(124,92,255,.32);
+    }
+    .pill .kbd{
+      font-family:var(--mono);
+      font-size:11px;
+      padding:2px 6px;
+      border-radius:8px;
+      border:1px solid var(--border);
+      color:var(--faint);
+    }
+
+    /* Hero */
+    .hero{
+      margin:20px auto 18px;
+      border:1px solid var(--border);
+      background: linear-gradient(180deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
+      border-radius: var(--radius2);
+      box-shadow: var(--shadow);
+      overflow:hidden;
+    }
+    .hero-inner{
+      padding:26px;
+      display:grid;
+      gap:18px;
+      grid-template-columns: 1.3fr .9fr;
+      align-items:start;
+    }
+    @media (max-width: 900px){
+      .hero-inner{grid-template-columns:1fr}
+      .brand{min-width:auto}
+    }
+
+    .tagline{
+      display:flex; gap:10px; flex-wrap:wrap;
+      margin:12px 0 0;
+    }
+    .chip{
+      padding:8px 10px;
+      border-radius: 999px;
+      border:1px solid var(--border);
+      background: rgba(0,0,0,.12);
+      color:var(--muted);
+      font-size:12px;
+    }
+    [data-theme="light"] .chip{background: rgba(255,255,255,.65)}
+    .chip strong{color:var(--text); font-weight:600}
+    .hero h2{
+      margin:0 0 8px;
+      font-size:34px;
+      line-height:1.08;
+      letter-spacing:-.6px;
+    }
+    .hero p{
+      margin:0;
+      color:var(--muted);
+      line-height:1.55;
+      font-size:14.5px;
+      max-width: 62ch;
+    }
+
+    .quick{
+      display:grid;
+      gap:12px;
+      align-content:start;
+    }
+    .card{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      border-radius: var(--radius);
+      padding:14px;
+    }
+    .card h3{
+      margin:0 0 8px;
+      font-size:13px;
+      text-transform:uppercase;
+      letter-spacing:.8px;
+      color:var(--faint);
+    }
+    .kvs{display:grid; gap:10px}
+    .kv{display:flex; align-items:flex-start; justify-content:space-between; gap:12px}
+    .kv .k{color:var(--muted); font-size:13px}
+    .kv .v{font-size:13px; color:var(--text); text-align:right}
+    .kv .v code{font-family:var(--mono); font-size:12px}
+    .links{display:flex; flex-wrap:wrap; gap:8px}
+    .link{
+      display:inline-flex; align-items:center; gap:8px;
+      padding:9px 10px;
+      border-radius: 14px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      font-size:13px;
+      color:var(--text);
+      cursor:pointer;
+      transition:.15s ease;
+    }
+    .link:hover{background: var(--panel2); transform: translateY(-1px)}
+
+    /* Sections */
+    section{
+      margin:16px 0;
+      scroll-margin-top: 120px;
+    }
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    @media (max-width: 900px){.grid{grid-template-columns:1fr}}
+    .inst-grid{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:10px;
+    }
+    @media (max-width: 900px){.inst-grid{grid-template-columns:repeat(2, 1fr)}}
+    .inst-chip{
+      background:var(--panel2);
+      border:1px solid var(--border);
+      border-radius:var(--radius);
+      padding:12px 14px;
+      font-size:13px;
+      line-height:1.4;
+    }
+    .inst-chip strong{color:var(--text);font-size:13.5px;}
+    .inst-chip .inst-type{color:var(--faint);font-size:11.5px;margin-top:2px;}
+    .section-title{
+      display:flex; align-items:center; justify-content:space-between; gap:10px;
+      margin:22px 0 10px;
+    }
+    .section-title h3{
+      margin:0;
+      font-size:14px;
+      text-transform:uppercase;
+      letter-spacing:1px;
+      color:var(--faint);
+    }
+    .section-title .hint{
+      color:var(--muted);
+      font-size:12px;
+    }
+
+    .item{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      border-radius: var(--radius);
+      padding:16px;
+      transition:.15s ease;
+      position:relative;
+      overflow:hidden;
+    }
+    .item:hover{background: var(--panel2); transform: translateY(-1px)}
+    .item .head{
+      display:flex; align-items:flex-start; justify-content:space-between; gap:12px;
+      margin-bottom:8px;
+    }
+    .item .role{
+      font-weight:700;
+      font-size:15px;
+      margin:0;
+    }
+    .item .meta{
+      color:var(--muted);
+      font-size:12.5px;
+      margin-top:4px;
+    }
+    .badge{
+      font-size:11px;
+      padding:6px 8px;
+      border-radius:999px;
+      border:1px solid var(--border);
+      background: rgba(124,92,255,.14);
+      color:var(--text);
+      white-space:nowrap;
+    }
+    .bullets{margin:10px 0 0; padding-left:18px; color:var(--muted); line-height:1.55}
+    .bullets li{margin:6px 0}
+
+    /* Skills */
+    .skills{
+      display:flex; gap:10px; flex-wrap:wrap;
+    }
+    .skill{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      border-radius: 999px;
+      padding:8px 10px;
+      font-size:12.5px;
+      color:var(--text);
+      cursor:pointer;
+      transition:.15s ease;
+      user-select:none;
+    }
+    .skill:hover{transform: translateY(-1px); background: var(--panel2)}
+    .skill[data-level="strong"]{box-shadow: 0 0 0 2px rgba(56,211,159,.18) inset}
+    .skill[data-level="core"]{box-shadow: 0 0 0 2px rgba(124,92,255,.18) inset}
+    .skill[data-level="plus"]{box-shadow: 0 0 0 2px rgba(45,226,230,.16) inset}
+
+    /* Portfolio */
+    .portfolio-controls{
+      display:flex; align-items:center; justify-content:space-between; gap:12px;
+      margin:10px 0 12px;
+      flex-wrap:wrap;
+    }
+    .search{
+      flex: 1 1 260px;
+      display:flex; align-items:center; gap:10px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      border-radius: 16px;
+      padding:10px 12px;
+      min-width: 240px;
+    }
+    .search input{
+      width:100%;
+      border:none;
+      outline:none;
+      background:transparent;
+      color:var(--text);
+      font-size:13px;
+    }
+    .filters{display:flex; gap:10px; flex-wrap:wrap}
+    .select{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      border-radius: 16px;
+      padding:10px 12px;
+      color:var(--text);
+      font-size:13px;
+      outline:none;
+      cursor:pointer;
+    }
+
+    .projects{
+      display:grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap:14px;
+    }
+    .project{
+      grid-column: span 6;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      border-radius: var(--radius);
+      padding:16px;
+      cursor:pointer;
+      transition:.15s ease;
+      position:relative;
+      overflow:hidden;
+    }
+    .project:hover{transform: translateY(-1px); background: var(--panel2)}
+    .project .top{
+      display:flex; justify-content:space-between; gap:10px; align-items:flex-start;
+    }
+    .project h4{margin:0; font-size:15px}
+    .project p{margin:10px 0 0; color:var(--muted); font-size:13.5px; line-height:1.5}
+    .project .tags{display:flex; gap:8px; flex-wrap:wrap; margin-top:12px}
+    .tag{
+      font-size:11px;
+      padding:6px 8px;
+      border-radius: 999px;
+      border:1px solid var(--border);
+      color:var(--muted);
+      background: rgba(0,0,0,.10);
+    }
+    [data-theme="light"] .tag{background: rgba(255,255,255,.65)}
+    .project .icon{
+      width:34px; height:34px; border-radius:14px;
+      background: linear-gradient(135deg, rgba(124,92,255,.85), rgba(45,226,230,.55));
+      border:1px solid rgba(255,255,255,.18);
+      box-shadow: 0 10px 22px rgba(0,0,0,.22);
+      flex:0 0 auto;
+    }
+    [data-theme="light"] .project .icon{border:1px solid rgba(0,0,0,.12)}
+    @media (max-width: 900px){
+      .project{grid-column: span 12}
+      .hero h2{font-size:28px}
+    }
+
+    /* Modal */
+    .modal-backdrop{
+      position:fixed; inset:0; z-index:80;
+      background: rgba(0,0,0,.56);
+      display:none;
+      align-items:center;
+      justify-content:center;
+      padding:18px;
+    }
+    .modal{
+      width:min(860px, 100%);
+      background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.04));
+      border:1px solid var(--border);
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      overflow:hidden;
+      transform: translateY(6px);
+      opacity:0;
+      transition: .18s ease;
+    }
+    .modal.show{transform: translateY(0); opacity:1}
+    .modal-head{
+      display:flex; align-items:flex-start; justify-content:space-between; gap:12px;
+      padding:16px 16px 10px;
+      border-bottom:1px solid var(--border);
+    }
+    .modal-title{
+      display:flex; gap:12px; align-items:flex-start;
+    }
+    .modal-title h4{margin:0; font-size:16px}
+    .modal-title .small{margin-top:4px; color:var(--muted); font-size:12.5px}
+    .modal-body{
+      padding:14px 16px 16px;
+      display:grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap:14px;
+    }
+    @media (max-width: 900px){.modal-body{grid-template-columns:1fr}}
+    .modal-body p{margin:0; color:var(--muted); line-height:1.6; font-size:13.5px}
+    .modal-body ul{margin:10px 0 0; padding-left:18px; color:var(--muted); line-height:1.55}
+    .modal-body li{margin:6px 0}
+    .close{
+      border:none;
+      background: rgba(255,255,255,.06);
+      border:1px solid var(--border);
+      color:var(--text);
+      border-radius: 14px;
+      padding:10px 12px;
+      cursor:pointer;
+      transition:.15s ease;
+    }
+    .close:hover{background: var(--panel2); transform: translateY(-1px)}
+    .modal-aside .mini{
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      border-radius: 18px;
+      padding:14px;
+    }
+    .mini h5{margin:0 0 8px; font-size:12px; color:var(--faint); text-transform:uppercase; letter-spacing:1px}
+    .mini .tags{display:flex; gap:8px; flex-wrap:wrap}
+    .mini .tag{color:var(--text)}
+    .muted{color:var(--muted)}
+    .hr{height:1px; background: var(--border); margin:12px 0}
+
+    /* Footer */
+    footer{
+      margin-top:24px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.03);
+      border-radius: var(--radius2);
+      padding:16px;
+      color:var(--muted);
+      font-size:12.5px;
+      display:flex;
+      justify-content:space-between;
+      gap:10px;
+      flex-wrap:wrap;
+    }
+    footer code{font-family:var(--mono); font-size:12px}
+
+    /* Print (PDF) — full color with header */
+    @media print{
+      * { -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; color-adjust: exact !important; }
+      .nav, .portfolio-controls, .btn, .pill, .modal-backdrop{display:none !important}
+      .topbar{
+        display:flex !important;
+        position:fixed !important;
+        top:0 !important;
+        left:0 !important;
+        width:100% !important;
+        z-index:9999 !important;
+        background:var(--bg) !important;
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        border-bottom:2px solid var(--accent) !important;
+      }
+      .topbar .actions{display:none !important}
+      main{padding-top:80px !important}
+      .hero, .item, .card, .project, .inst-chip{
+        break-inside:avoid;
+      }
+      .wrap{padding:0}
+      a{text-decoration:none}
+      footer .btn, footer .pill{display:none !important}
+    }
+
+    /* Reduced motion */
+    @media (prefers-reduced-motion: reduce){
+      *{transition:none !important; scroll-behavior:auto !important}
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <img class="avatar" src="oau_profile.jpg" alt="Ombeni Aidani Uhahula" />
+        <div>
+          <h1 id="name">Ombeni Aidani</h1>
+          <div class="sub" id="headline">Software Engineer • Systems Architect • Enterprise & Banking Integrations</div>
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="btn small" id="copyLink" title="Copy share link">
+          <span class="dot"></span> Share
+        </button>
+<button class="btn small" id="printBtn" title="Print / Save as PDF">
+          <span class="dot"></span> PDF
+        </button>
+        <button class="btn small" id="themeBtn" title="Toggle theme (T)">
+          <span class="dot"></span> Theme
+        </button>
+      </div>
+    </div>
+
+    <div class="nav" role="navigation" aria-label="CV Sections">
+      <button class="pill active" data-jump="#about">About <span class="kbd">1</span></button>
+      <button class="pill" data-jump="#skills">Skills <span class="kbd">2</span></button>
+      <button class="pill" data-jump="#experience">Experience <span class="kbd">3</span></button>
+      <button class="pill" data-jump="#portfolio">Portfolio <span class="kbd">4</span></button>
+      <button class="pill" data-jump="#education">Education <span class="kbd">5</span></button>
+      <button class="pill" data-jump="#institutions">Clients <span class="kbd">6</span></button>
+    </div>
+  </div>
+
+  <main class="wrap">
+    <div class="hero" id="about">
+      <div class="hero-inner">
+        <div>
+          <h2>Curriculum Vitae — Software Engineer & Systems Architect</h2>
+          <p>
+            Enterprise-focused Software Engineer and Systems Architect with experience delivering scalable institutional platforms,
+            banking integrations, and production-grade infrastructure. Backend in <strong>Go</strong>, <strong>Java</strong>, and <strong>Laravel</strong>,
+            plus <strong>Kubernetes/DevOps</strong> and secure transaction workflows.
+          </p>
+
+          <div class="tagline" id="chips">
+            <!-- JS inject -->
+          </div>
+        </div>
+
+        <div class="quick">
+          <div class="card">
+            <h3>Quick Facts</h3>
+            <div class="kvs" id="quickFacts">
+              <!-- JS inject -->
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Contact</h3>
+            <div class="links" id="contactLinks">
+              <!-- JS inject -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Skills -->
+    <section id="skills">
+      <div class="section-title">
+        <h3>Skills</h3>
+        <div class="hint">Click a skill to highlight related portfolio items.</div>
+      </div>
+
+      <div class="item">
+        <div class="skills" id="skillsWrap"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+      <div class="section-title">
+        <h3>Experience</h3>
+      </div>
+
+      <div class="grid" id="experienceWrap"></div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio">
+      <div class="section-title">
+        <h3>Project Portfolio</h3>
+        <div class="hint">Search + filter. Click a card for details.</div>
+      </div>
+
+      <div class="portfolio-controls">
+        <div class="search" title="Search projects (/)">
+          <span style="opacity:.75">🔎</span>
+          <input id="searchInput" type="search" placeholder="Search: OSIM, CampusMaster, Kubernetes, hosting, banking..." />
+        </div>
+
+        <div class="filters">
+          <select class="select" id="filterType" title="Filter by type">
+            <option value="all">All types</option>
+          </select>
+          <select class="select" id="filterTag" title="Filter by tag">
+            <option value="all">All tags</option>
+          </select>
+          <button class="btn" id="clearFilters" title="Clear filters (Esc)">
+            <span class="dot"></span> Clear
+          </button>
+        </div>
+      </div>
+
+      <div class="projects" id="projectsWrap"></div>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+      <div class="section-title">
+        <h3>Education</h3>
+        <div class="hint">Dar es Salaam Institute of Technology (DIT)</div>
+      </div>
+
+      <div class="grid" id="educationWrap"></div>
+    </section>
+
+    <!-- Institutions -->
+    <section id="institutions">
+      <div class="section-title">
+        <h3>Institutions & Clients</h3>
+        <div class="hint" id="instCount"></div>
+      </div>
+      <div class="inst-grid" id="institutionsWrap"></div>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> <strong>Ombeni Aidani Uhahula</strong> — Curriculum Vitae</div>
+      <div>Keyboard: <code>1-6</code> sections • <code>/</code> search • <code>T</code> theme • <code>P</code> print</div>
+    </footer>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true">
+    <div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Project details">
+      <div class="modal-head">
+        <div class="modal-title">
+          <div class="icon" id="modalIcon" aria-hidden="true"></div>
+          <div>
+            <h4 id="modalTitle">Project</h4>
+            <div class="small" id="modalSubtitle">Category • Stack</div>
+          </div>
+        </div>
+        <button class="close" id="modalClose">Close</button>
+      </div>
+      <div class="modal-body">
+        <div>
+          <p id="modalDesc"></p>
+          <ul id="modalBullets"></ul>
+        </div>
+        <div class="modal-aside">
+          <div class="mini">
+            <h5>Highlights</h5>
+            <div class="muted" id="modalHighlights" style="font-size:13px; line-height:1.6"></div>
+            <div class="hr"></div>
+            <h5>Tags</h5>
+            <div class="tags" id="modalTags"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>
+  // =========================
+  // Editable CV Data
+  // =========================
+  const CV = {
+    person: {
+      name: "Ombeni Aidani Uhahula",
+      location: "Dar es Salaam, Tanzania",
+      headline: "Software Engineer • Systems Architect • Enterprise & Banking Integrations",
+      summary:
+        "Software Engineer and Systems Architect building production platforms used by 40+ educational institutions across Tanzania. I design and ship multi-tenant SaaS systems, banking integrations with NBC/CRDB/MKCB/TCB, and Sage 300/200 accounting bridges — end to end, from Go and Laravel backends to Kubernetes-orchestrated infrastructure. Founder of Rayomi Technology, where I lead architecture and delivery for CampusMaster ERP, OSIM, and a suite of payment, automation, and data processing tools.",
+      quickFacts: [
+        { k: "Location", v: "Dar es Salaam, Tanzania" },
+        { k: "Focus", v: "Multi-tenant SaaS • Banking APIs • Education Platforms" },
+        { k: "Backend", v: "Go (Fiber) • Laravel 12 / Filament 5 • Java (Maven)" },
+        { k: "Frontend", v: "React 18 • TypeScript • Svelte • Livewire" },
+        { k: "Data", v: "PostgreSQL • MySQL/MariaDB • Redis • SQL Server" },
+        { k: "Infrastructure", v: "Kubernetes • Docker • Nginx • Let's Encrypt • Linux" },
+      ],
+      contacts: [
+        { label: "Email", value: "ombeniadani@gmail.com", href: "mailto:ombeniadani@gmail.com" },
+        { label: "WhatsApp", value: "+255 766 407 007", href: "https://wa.me/255766407007" },
+        { label: "GitHub", value: "github.com/uhahula", href: "https://github.com/uhahula" },
+        { label: "LinkedIn", value: "linkedin.com/in/ombeni", href: "https://www.linkedin.com/in/ombeni" },
+      ],
+      chips: [
+        { strong: "40+ institutions", text: "serving universities and colleges in production" },
+        { strong: "Banking APIs", text: "NBC, CRDB, MKCB, TCB gateway clients" },
+        { strong: "Sage 300/200", text: "accounting sync, receipt batches, reconciliation" },
+        { strong: "Multi-tenant SaaS", text: "per-institution databases, SSL, domain routing" },
+      ]
+    },
+
+    skills: [
+      { name: "Go (Fiber, Wails)", level: "core", tags: ["backend","api","payments","desktop"] },
+      { name: "Laravel / Filament", level: "core", tags: ["backend","erp","web","saas"] },
+      { name: "Java (Maven)", level: "strong", tags: ["backend","enterprise","integrations"] },
+      { name: "PHP (CodeIgniter)", level: "strong", tags: ["backend","legacy","web"] },
+      { name: "React 18 / TypeScript", level: "strong", tags: ["frontend","ui","web"] },
+      { name: "Svelte / Vite", level: "plus", tags: ["frontend","desktop"] },
+      { name: "PostgreSQL", level: "core", tags: ["database","backend"] },
+      { name: "MySQL / MariaDB", level: "core", tags: ["database","backend"] },
+      { name: "Redis", level: "strong", tags: ["database","caching","queues"] },
+      { name: "SQL Server (MSSQL)", level: "strong", tags: ["database","integrations"] },
+      { name: "Docker / Compose", level: "core", tags: ["devops","infra"] },
+      { name: "Kubernetes", level: "strong", tags: ["devops","infra"] },
+      { name: "Nginx / Let's Encrypt", level: "core", tags: ["devops","infra","security"] },
+      { name: "Banking API Integrations", level: "core", tags: ["payments","banking","security"] },
+      { name: "Sage 300 / 200 API", level: "strong", tags: ["integrations","finance"] },
+      { name: "Multi-tenant Architecture", level: "core", tags: ["architecture","saas"] },
+      { name: "Python (Data/Scripts)", level: "plus", tags: ["data","automation"] },
+      { name: "Android (Kotlin/Java)", level: "plus", tags: ["mobile","scanner"] },
+      { name: "Linux Administration", level: "strong", tags: ["devops","infra"] },
+    ],
+
+    experience: [
+      {
+        role: "Founder & Lead Software Engineer",
+        org: "Rayomi Technology",
+        period: "2019 – Present",
+        badge: "Enterprise Delivery",
+        bullets: [
+          "Built and maintain CampusMaster ERP (Laravel 12 + Filament 5) — a multi-tenant education platform with plugin-based modules for academics, finance, HR, and admissions.",
+          "Developed and operate OSIM, a student information system running in production at 40+ Tanzanian universities and colleges with per-institution databases.",
+          "Author of pspgwclient — a Go library providing typed API clients for NBC, NMB, CRDB, MKCB, TCB, PBZ banks and an SMS gateway, used across payment projects.",
+          "Built OSIMSINQ, a Go + Wails desktop application that syncs student invoices and payment receipts between OSIM and Sage 300/200 accounting via REST APIs with batch posting and retry logic.",
+          "Designed a Go payment gateway (rtxpgp) using Fiber, JWT auth, Memcached, and the pspgwclient library to process institutional transactions.",
+          "Created REMS (Go + Fiber + PostgreSQL + Redis) for research supervision management — handles supervisor assignments, meeting scheduling (iCal), PDF transcripts, and async task queues via Asynq.",
+          "Manage production infrastructure: 85+ SSL domains, MariaDB and PostgreSQL clusters, Docker Compose orchestration, Nginx reverse proxy routing, and Let's Encrypt automation on Linux.",
+        ]
+      },
+      {
+        role: "Systems & Infrastructure Engineer",
+        org: "Institutional Deployments",
+        period: "2019 – Present",
+        badge: "DevOps & Hosting",
+        bullets: [
+          "Operate multi-tenant hosting for 40+ institutions — each with dedicated subdomains (osim.*.ac.tz), databases, and SSL certificates.",
+          "Containerize services with Docker Compose (PHP-FPM, MariaDB, PostgreSQL, Redis, Go backends) and manage Kubernetes clusters for scalable workloads.",
+          "Built Python-based bank statement reconciliation tooling for automated transaction matching and HTML report generation.",
+          "Developed a Go web scraper with PostgreSQL backend (500-connection pool) for institutional data collection and processing.",
+          "Integrate with government APIs — TCU (Tanzania Commission for Universities) and NACTE via custom PHP and Go client libraries.",
+        ]
+      }
+    ],
+
+    education: [
+      {
+        title: "Bachelor Degree in Computer Engineering",
+        org: "Dar es Salaam Institute of Technology (DIT), Tanzania",
+        period: "Completed 2019",
+        badge: "Bachelor",
+        bullets: [
+          "Core training in software engineering, computing systems, and applied engineering fundamentals."
+        ]
+      },
+      {
+        title: "Diploma in Computer Engineering",
+        org: "Dar es Salaam Institute of Technology (DIT), Tanzania",
+        period: "Prior to 2019",
+        badge: "Diploma",
+        bullets: [
+          "Practical foundations in computer engineering, systems development, and technical problem solving."
+        ]
+      }
+    ],
+
+    projects: [
+      {
+        id: "campusmaster",
+        name: "CampusMaster — Multi-tenant Education ERP",
+        type: "Enterprise Software",
+        iconSeed: 1,
+        description:
+          "A multi-tenant education management SaaS built on Laravel 12 and Filament 5 with a plugin-based architecture. Supports applicant portals, student portals, and central admission portals. Uses stancl/tenancy for per-institution database isolation, Doctrine ORM, AWS S3, Ably realtime, and Prism PHP for AI features.",
+        bullets: [
+          "Plugin SDK with global and tenant-scoped plugins (e.g., campusmaster/hr-management) loaded via Composer path repositories.",
+          "Three frontend portals (applicant, student, central admission) alongside a Filament 5 admin backend.",
+          "Integrates with TCU API, SendGrid, Mailgun, Postmark, Resend for email; Pusher/Ably for realtime; AWS for file storage.",
+          "Parallel test execution with ParaTest, PHPUnit 11, and Laravel Boost.",
+        ],
+        highlights: "Laravel 12 • Filament 5 • Multi-tenant (stancl/tenancy) • Plugin architecture • 3 portals",
+        tags: ["Laravel","Filament","React","TypeScript","Multi-tenant","SaaS","ERP"]
+      },
+      {
+        id: "osim",
+        name: "OSIM — Student Information System (40+ institutions)",
+        type: "Enterprise Software",
+        iconSeed: 2,
+        description:
+          "Production college information system serving 40+ Tanzanian universities and colleges. Built on PHP/CodeIgniter with per-institution MariaDB databases. Manages the full student lifecycle: registration, enrollment, grading (GPA with multiple classification systems), fees, transcripts, certificates, and alumni tracking.",
+        bullets: [
+          "80+ database schema migrations across a mature codebase with OAuth2 API, 2FA, and RBAC access control.",
+          "Integrates with Moodle LMS, NACTE, and TCU government APIs for academic compliance.",
+          "PDF generation (mPDF), bulk CSV import/export, ID card templating, and webcam-based photo capture.",
+          "Email (SendGrid, Mailjet) and SMS (Instasent) notifications with WebSocket support via Ratchet.",
+        ],
+        highlights: "40+ institutions • PHP/CodeIgniter • MariaDB • NACTE/TCU/Moodle integrations • OAuth2",
+        tags: ["PHP","CodeIgniter","MySQL","Education","Payments","Government API"]
+      },
+      {
+        id: "rems",
+        name: "REMS — Research & Exam Management System",
+        type: "Enterprise Software",
+        iconSeed: 3,
+        description:
+          "A Go backend system built with Fiber, GORM, and PostgreSQL for managing research supervision workflows. Features supervisor assignment, meeting scheduling with iCal integration, email notifications via SendGrid, PDF transcript generation, and async background jobs via Asynq + Redis.",
+        bullets: [
+          "Go Fiber API with JWT authentication, Helmet security headers, and request validation.",
+          "PostgreSQL with GORM for data persistence; Redis for caching and Asynq task queues.",
+          "iCal (.ics) meeting invitations, Luhn validation, and user-agent parsing for analytics.",
+          "Dependency injection via uber/fx; structured logging with zerolog; CLI via urfave/cli.",
+        ],
+        highlights: "Go • Fiber • PostgreSQL • Redis/Asynq • iCal • PDF generation",
+        tags: ["Go","Fiber","PostgreSQL","Redis","Research","PDF"]
+      },
+      {
+        id: "pspgwclient",
+        name: "pspgwclient — Banking API Client Library",
+        type: "Library / SDK",
+        iconSeed: 8,
+        description:
+          "A Go client library providing typed API clients for Tanzanian banks and payment service providers. Supports NBC, NMB, CRDB (v2), MKCB, TCB, PBZ, and an SMS gateway. Published as a versioned Go module and used as a dependency across payment gateway and integration projects.",
+        bullets: [
+          "Versioned clients per bank (NBC, NMB, CRDB, MKCB, TCB, PBZ, SMS gateway) with unit tests.",
+          "NBC client includes callback handling with documented webhook patterns.",
+          "Structured logging with zerolog; HTTP transport via gentleman; crypto for signature verification.",
+        ],
+        highlights: "Go module • NBC • NMB • CRDB • MKCB • TCB • PBZ • SMS gateway",
+        tags: ["Go","Banking","API","Payments","Library","NMB","CRDB","NBC","TCB","PBZ"]
+      },
+      {
+        id: "osimsinq",
+        name: "OSIMSINQ — OSIM ↔ Sage Accounting Bridge",
+        type: "Desktop / Integration",
+        iconSeed: 4,
+        description:
+          "A Go + Wails v2 desktop application (with Svelte frontend) that syncs student data, invoices, and payment receipts between OSIM and Sage 300/200 accounting systems via SQL Server staging. Runs as a Windows desktop app, system tray agent, or Windows Service.",
+        bullets: [
+          "Downloads students, invoices, and transactions from OSIM REST API into a local SQL Server database.",
+          "Creates and posts Sage 300 receipt batches with retry logic (3–8 retries, exponential backoff).",
+          "Bank mapping engine routes transactions to correct accounts with unmapped transaction tracking.",
+          "Runs as GUI (Wails), headless Windows Service (kardianos/service), system tray (getlantern/systray), or one-shot sync.",
+        ],
+        highlights: "Go • Wails/Svelte • SQL Server • Sage 300/200 • Windows Service • Receipt batching",
+        tags: ["Go","Wails","Svelte","Sage 300","SQL Server","Desktop","Accounting"]
+      },
+      {
+        id: "rtxpgp",
+        name: "rtxpgp — Institutional Payment Gateway",
+        type: "Backend Service",
+        iconSeed: 5,
+        description:
+          "A Go payment gateway API built with Fiber that processes institutional transactions through multiple Tanzanian banks. Uses the pspgwclient library for bank communication, JWT-based authentication, Memcached for session/caching, and SendGrid for notifications.",
+        bullets: [
+          "Fiber HTTP server with Helmet security, request validation, and structured zerolog logging.",
+          "Consumes pspgwclient v1.10+ for multi-bank transaction routing.",
+          "PostgreSQL persistence via GORM; user-agent analytics; uber/fx dependency injection.",
+        ],
+        highlights: "Go • Fiber • Multi-bank routing • JWT • Memcached • PostgreSQL",
+        tags: ["Go","Fiber","Payments","Banking","PostgreSQL","API"]
+      },
+      {
+        id: "webhosting",
+        name: "Production Infrastructure — 85+ Domains",
+        type: "Infrastructure",
+        iconSeed: 6,
+        description:
+          "Production multi-tenant hosting infrastructure serving 40+ institutional clients. Each institution gets a dedicated subdomain (osim.*.ac.tz), SSL certificate, and database. Includes MariaDB and PostgreSQL clusters, Docker Compose stacks, Nginx reverse proxy, and Let's Encrypt automation.",
+        bullets: [
+          "85+ SSL-certified domains managed via Let's Encrypt with automated renewal.",
+          "Docker Compose orchestration: PHP-FPM, MariaDB, PostgreSQL 18, Redis, Go services.",
+          "Nginx reverse proxy with per-institution routing, TLS termination, and security hardening.",
+          "Odoo ERP instances per institution for auxiliary accounting and operations.",
+        ],
+        highlights: "85+ domains • Let's Encrypt • Docker Compose • Nginx • Multi-tenant • Odoo",
+        tags: ["Docker","Nginx","Linux","SSL","PostgreSQL","MariaDB","Hosting"]
+      },
+      {
+        id: "banking",
+        name: "Bank Statement Reconciliation & Data Processing",
+        type: "Automation / Tools",
+        iconSeed: 7,
+        description:
+          "A suite of automation tools: Python-based bank statement analyzer for transaction reconciliation and HTML report generation; Go web scraper with PostgreSQL (500-connection pool) for institutional data collection; NHIF health insurance API wrapper in Java; and an Android clearance scanner app for student ID verification.",
+        bullets: [
+          "Python reconciliation scripts with automated matching and formatted HTML/TXT reports.",
+          "Go web scraper (oau-webscrapper) with PostgreSQL backend for high-volume data collection.",
+          "Java/Maven NHIF API wrapper (nhifuse) for health insurance verification workflows.",
+          "Android app (OSIMClearanceScanner) built with Gradle for on-site student clearance scanning.",
+        ],
+        highlights: "Python • Go scraper • Java NHIF API • Android scanner • Reconciliation",
+        tags: ["Python","Go","Java","Android","Automation","Banking","Data"]
+      },
+      {
+        id: "tcuapi",
+        name: "tcuapiclient — TCU API Client Library",
+        type: "Library / SDK",
+        iconSeed: 9,
+        description:
+          "A PHP client library for the Tanzania Commission for Universities (TCU) API. Published as a Composer package (mblogik/tcuapiclient) and used in CampusMaster for academic compliance, student verification, and programme data synchronization.",
+        bullets: [
+          "Composer package with versioned releases, PHPUnit tests, and CI via GitHub Actions.",
+          "Handles TCU endpoints for student confirmation, programme data, and compliance checks.",
+          "Database migrations and seeding for local TCU data caching.",
+        ],
+        highlights: "PHP • Composer package • TCU API • GitHub Actions CI • Used by CampusMaster",
+        tags: ["PHP","Composer","Government API","Education","Library"]
+      }
+    ],
+
+    institutions: [
+      { name: "KIUT", full: "Kampala International University in Tanzania", type: "University" },
+      { name: "SAUT", full: "St. Augustine University of Tanzania", type: "University" },
+      { name: "SAUT Arusha", full: "St. Augustine University — Arusha Campus", type: "University" },
+      { name: "SUZA", full: "State University of Zanzibar", type: "University" },
+      { name: "HKMU", full: "Hubert Kairuki Memorial University", type: "University" },
+      { name: "CUHAS", full: "Catholic University of Health and Allied Sciences", type: "University" },
+      { name: "SMMUCO", full: "Stefano Moshi Memorial University College", type: "University College" },
+      { name: "KCMUCO", full: "Kilimanjaro Christian Medical University College", type: "University College" },
+      { name: "SUMAIT", full: "Sumait University", type: "University" },
+      { name: "UoA", full: "University of Arusha", type: "University" },
+      { name: "UoI", full: "University of Iringa", type: "University" },
+      { name: "Makumira", full: "Tumaini University Makumira", type: "University" },
+      { name: "TUDARCO", full: "Tumaini University Dar es Salaam College", type: "University College" },
+      { name: "DMI", full: "Dar es Salaam Maritime Institute", type: "Institute" },
+      { name: "IAA", full: "Institute of Accountancy Arusha", type: "Institute" },
+      { name: "MNMA", full: "Mwalimu Nyerere Memorial Academy", type: "Academy" },
+      { name: "MTI", full: "Moshi Technological Institute", type: "Institute" },
+      { name: "AJUCO", full: "Archbishop James University College", type: "University College" },
+      { name: "AMUCTA", full: "Archbishop Mihayo University College of Tabora", type: "University College" },
+      { name: "CARUMCO", full: "Catholic University College of Mbeya", type: "University College" },
+      { name: "FHTI", full: "Faraja Health Training Institute", type: "Institute" },
+      { name: "GSMC", full: "Good Samaritan Medical College", type: "College" },
+      { name: "KIAHS", full: "Kilimanjaro Institute of Allied Health Sciences", type: "Institute" },
+      { name: "LIHAS", full: "Lugalo Institute of Health and Allied Sciences", type: "Institute" },
+      { name: "MEGACOHAS", full: "Mega College of Health and Allied Sciences", type: "College" },
+      { name: "MIHS", full: "Mikocheni Institute of Health Sciences", type: "Institute" },
+      { name: "PCOHAS", full: "Pioneer College of Health and Allied Sciences", type: "College" },
+      { name: "RHTI", full: "Regional Health Training Institute", type: "Institute" },
+      { name: "STC", full: "St. Charles College", type: "College" },
+      { name: "STEMMUCO", full: "Stella Maris Mtwara University College", type: "University College" },
+      { name: "SOCAITE", full: "Southern College of Arts, ICT & Education", type: "College" },
+      { name: "WIARC", full: "Wete Institute of Agricultural Research Centre", type: "Institute" },
+      { name: "ZACOHAS", full: "Zanzibar College of Health and Allied Sciences", type: "College" },
+      { name: "CHATO COHEST", full: "Chato College of Health Sciences & Technology", type: "College" },
+      { name: "SMIHAS", full: "Singida Medical Institute of Health & Allied Sciences", type: "Institute" },
+      { name: "Bugando", full: "Bugando Medical Centre / Training Institute", type: "Medical Centre" },
+      { name: "NBC", full: "National Bank of Commerce — Payment Integration", type: "Banking" },
+      { name: "CRDB", full: "CRDB Bank — Payment Gateway Integration", type: "Banking" },
+      { name: "NMB", full: "National Microfinance Bank — Payment Integration", type: "Banking" },
+      { name: "TCB", full: "Tanzania Commercial Bank — Payment Integration", type: "Banking" },
+      { name: "PBZ", full: "People's Bank of Zanzibar — Payment Integration", type: "Banking" },
+      { name: "MKCB", full: "Mkombozi Commercial Bank — Payment Integration", type: "Banking" },
+    ]
+  };
+
+  // =========================
+  // Helpers
+  // =========================
+  const $ = (sel, el=document) => el.querySelector(sel);
+  const $$ = (sel, el=document) => [...el.querySelectorAll(sel)];
+  const uniq = (arr) => [...new Set(arr)];
+  const clamp = (n, a, b) => Math.max(a, Math.min(b, n));
+
+  // Theme persistence
+  const THEME_KEY = "cv_theme";
+  function setTheme(theme){
+    document.documentElement.dataset.theme = theme;
+    localStorage.setItem(THEME_KEY, theme);
+  }
+  function toggleTheme(){
+    const cur = document.documentElement.dataset.theme || "dark";
+    setTheme(cur === "dark" ? "light" : "dark");
+  }
+
+  // =========================
+  // Render
+  // =========================
+  function renderHeader(){
+    $("#name").textContent = CV.person.name;
+    $("#headline").textContent = CV.person.headline;
+    $("#year").textContent = new Date().getFullYear();
+  }
+
+  function renderChips(){
+    const el = $("#chips");
+    el.innerHTML = "";
+    CV.person.chips.forEach(c=>{
+      const chip = document.createElement("div");
+      chip.className = "chip";
+      chip.innerHTML = `<strong>${escapeHtml(c.strong)}</strong> — ${escapeHtml(c.text)}`;
+      el.appendChild(chip);
+    });
+  }
+
+  function renderQuickFacts(){
+    const el = $("#quickFacts");
+    el.innerHTML = "";
+    CV.person.quickFacts.forEach(q=>{
+      const row = document.createElement("div");
+      row.className = "kv";
+      row.innerHTML = `<div class="k">${escapeHtml(q.k)}</div><div class="v">${escapeHtml(q.v)}</div>`;
+      el.appendChild(row);
+    });
+  }
+
+  function renderContacts(){
+    const el = $("#contactLinks");
+    el.innerHTML = "";
+    CV.person.contacts.forEach(c=>{
+      const a = document.createElement("a");
+      a.className = "link";
+      a.href = c.href || "#";
+      a.target = c.href?.startsWith("http") ? "_blank" : "_self";
+      a.rel = c.href?.startsWith("http") ? "noopener noreferrer" : "";
+      a.innerHTML = `↗ <strong>${escapeHtml(c.label)}:</strong> <span style="color:var(--muted)">${escapeHtml(c.value)}</span>`;
+      el.appendChild(a);
+    });
+  }
+
+  function renderSkills(){
+    const el = $("#skillsWrap");
+    el.innerHTML = "";
+    CV.skills.forEach(s=>{
+      const b = document.createElement("button");
+      b.className = "skill";
+      b.type = "button";
+      b.dataset.level = s.level;
+      b.dataset.skill = s.name;
+      b.dataset.tags = (s.tags || []).join(",");
+      b.textContent = s.name;
+      b.addEventListener("click", () => {
+        const active = b.classList.toggle("active-skill");
+        // If activated, filter portfolio by that skill name (tag match)
+        const skillText = s.name.toLowerCase();
+        const tagKeys = new Set([skillText, ...(s.tags||[]).map(t=>t.toLowerCase())]);
+        applyPortfolioFilters({ skillTags: active ? tagKeys : null });
+        // Visual: de-activate other skills if this one becomes active
+        if(active){
+          $$(".skill").forEach(x=>{ if(x!==b) x.classList.remove("active-skill"); });
+        }
+      });
+      el.appendChild(b);
+    });
+  }
+
+  function renderExperience(){
+    const el = $("#experienceWrap");
+    el.innerHTML = "";
+    CV.experience.forEach(x=>{
+      const card = document.createElement("div");
+      card.className = "item";
+      card.innerHTML = `
+        <div class="head">
+          <div>
+            <div class="role">${escapeHtml(x.role)}</div>
+            <div class="meta">${escapeHtml(x.org)} • ${escapeHtml(x.period)}</div>
+          </div>
+          <div class="badge">${escapeHtml(x.badge || "Experience")}</div>
+        </div>
+        <ul class="bullets">${(x.bullets||[]).map(b=>`<li>${escapeHtml(b)}</li>`).join("")}</ul>
+      `;
+      el.appendChild(card);
+    });
+  }
+
+  function renderEducation(){
+    const el = $("#educationWrap");
+    el.innerHTML = "";
+    CV.education.forEach(x=>{
+      const card = document.createElement("div");
+      card.className = "item";
+      card.innerHTML = `
+        <div class="head">
+          <div>
+            <div class="role">${escapeHtml(x.title)}</div>
+            <div class="meta">${escapeHtml(x.org)} • ${escapeHtml(x.period)}</div>
+          </div>
+          <div class="badge">${escapeHtml(x.badge || "Education")}</div>
+        </div>
+        <ul class="bullets">${(x.bullets||[]).map(b=>`<li>${escapeHtml(b)}</li>`).join("")}</ul>
+      `;
+      el.appendChild(card);
+    });
+  }
+
+  function renderInstitutions(){
+    const el = $("#institutionsWrap");
+    const countEl = $("#instCount");
+    el.innerHTML = "";
+    const sorted = [...CV.institutions].sort((a,b)=>a.name.localeCompare(b.name));
+    countEl.textContent = sorted.length + " institutions & partners";
+    sorted.forEach(x=>{
+      const chip = document.createElement("div");
+      chip.className = "inst-chip";
+      chip.innerHTML = `<strong>${escapeHtml(x.name)}</strong><div class="inst-type">${escapeHtml(x.full)}</div>`;
+      el.appendChild(chip);
+    });
+  }
+
+  // =========================
+  // Portfolio filtering
+  // =========================
+  let state = {
+    q: "",
+    type: "all",
+    tag: "all",
+    skillTags: null
+  };
+
+  function buildFilterOptions(){
+    const types = uniq(CV.projects.map(p=>p.type)).sort();
+    const tags = uniq(CV.projects.flatMap(p=>p.tags)).sort();
+
+    const typeSel = $("#filterType");
+    const tagSel  = $("#filterTag");
+
+    // Populate once
+    types.forEach(t=>{
+      const o = document.createElement("option");
+      o.value = t;
+      o.textContent = t;
+      typeSel.appendChild(o);
+    });
+    tags.forEach(t=>{
+      const o = document.createElement("option");
+      o.value = t;
+      o.textContent = t;
+      tagSel.appendChild(o);
+    });
+  }
+
+  function projectMatches(p){
+    const q = state.q.trim().toLowerCase();
+    const typeOk = (state.type === "all") || (p.type === state.type);
+    const tagOk  = (state.tag === "all") || (p.tags || []).includes(state.tag);
+
+    let qOk = true;
+    if(q){
+      const hay = (p.name + " " + p.type + " " + (p.description||"") + " " + (p.tags||[]).join(" ")).toLowerCase();
+      qOk = hay.includes(q);
+    }
+
+    let skillOk = true;
+    if(state.skillTags){
+      const hay2 = (p.name + " " + (p.tags||[]).join(" ") + " " + (p.type||"")).toLowerCase();
+      skillOk = [...state.skillTags].some(k => hay2.includes(k));
+    }
+
+    return typeOk && tagOk && qOk && skillOk;
+  }
+
+  function renderProjects(){
+    const el = $("#projectsWrap");
+    el.innerHTML = "";
+
+    const filtered = CV.projects.filter(projectMatches);
+
+    if(filtered.length === 0){
+      const empty = document.createElement("div");
+      empty.className = "item";
+      empty.style.gridColumn = "span 12";
+      empty.innerHTML = `
+        <div class="head">
+          <div>
+            <div class="role">No results</div>
+            <div class="meta">Try clearing filters or searching different keywords.</div>
+          </div>
+          <div class="badge">Portfolio</div>
+        </div>
+      `;
+      el.appendChild(empty);
+      return;
+    }
+
+    filtered.forEach(p=>{
+      const card = document.createElement("div");
+      card.className = "project";
+      card.tabIndex = 0;
+      card.role = "button";
+      card.setAttribute("aria-label", `Open ${p.name}`);
+
+      const iconStyle = iconGradient(p.iconSeed);
+      card.innerHTML = `
+        <div class="top">
+          <div>
+            <h4>${escapeHtml(p.name)}</h4>
+            <div class="meta">${escapeHtml(p.type)}</div>
+          </div>
+          <div class="icon" style="${iconStyle}" aria-hidden="true"></div>
+        </div>
+        <p>${escapeHtml(p.description)}</p>
+        <div class="tags">${(p.tags||[]).slice(0,6).map(t=>`<span class="tag">${escapeHtml(t)}</span>`).join("")}</div>
+      `;
+
+      card.addEventListener("click", () => openModal(p));
+      card.addEventListener("keydown", (e)=>{
+        if(e.key === "Enter" || e.key === " "){
+          e.preventDefault();
+          openModal(p);
+        }
+      });
+      el.appendChild(card);
+    });
+  }
+
+  function applyPortfolioFilters({q, type, tag, skillTags} = {}){
+    if(typeof q === "string") state.q = q;
+    if(typeof type === "string") state.type = type;
+    if(typeof tag === "string") state.tag = tag;
+    if(skillTags !== undefined) state.skillTags = skillTags;
+
+    // keep inputs in sync
+    $("#searchInput").value = state.q;
+    $("#filterType").value = state.type;
+    $("#filterTag").value = state.tag;
+
+    renderProjects();
+  }
+
+  // =========================
+  // Modal
+  // =========================
+  const backdrop = $("#modalBackdrop");
+  const modal = $("#modal");
+
+  function openModal(p){
+    $("#modalTitle").textContent = p.name;
+    $("#modalSubtitle").textContent = `${p.type} • ${(p.tags||[]).slice(0,4).join(" • ")}`;
+    $("#modalDesc").textContent = p.description || "";
+    $("#modalHighlights").textContent = p.highlights || "—";
+    $("#modalBullets").innerHTML = (p.bullets||[]).map(b=>`<li>${escapeHtml(b)}</li>`).join("");
+    $("#modalTags").innerHTML = (p.tags||[]).map(t=>`<span class="tag">${escapeHtml(t)}</span>`).join("");
+    $("#modalIcon").setAttribute("style", iconGradient(p.iconSeed));
+
+    backdrop.style.display = "flex";
+    requestAnimationFrame(()=> modal.classList.add("show"));
+    backdrop.setAttribute("aria-hidden","false");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeModal(){
+    modal.classList.remove("show");
+    backdrop.setAttribute("aria-hidden","true");
+    document.body.style.overflow = "";
+    setTimeout(()=> backdrop.style.display = "none", 140);
+  }
+
+  $("#modalClose").addEventListener("click", closeModal);
+  backdrop.addEventListener("click", (e)=>{
+    if(e.target === backdrop) closeModal();
+  });
+
+  // =========================
+  // Navigation
+  // =========================
+  function jumpTo(hash){
+    const el = document.querySelector(hash);
+    if(!el) return;
+    el.scrollIntoView({behavior:"smooth", block:"start"});
+    $$(".pill").forEach(p=>p.classList.toggle("active", p.dataset.jump === hash));
+    history.replaceState(null, "", hash);
+  }
+
+  $$(".pill").forEach(p=>{
+    p.addEventListener("click", ()=> jumpTo(p.dataset.jump));
+  });
+
+  // =========================
+  // Buttons
+  // =========================
+  $("#themeBtn").addEventListener("click", toggleTheme);
+
+  $("#printBtn").addEventListener("click", ()=> window.print());
+
+  $("#copyLink").addEventListener("click", async ()=>{
+    try{
+      const url = location.href.split("#")[0];
+      await navigator.clipboard.writeText(url);
+      toast("Link copied.");
+    }catch{
+      toast("Could not copy link.");
+    }
+  });
+
+
+  $("#clearFilters").addEventListener("click", ()=>{
+    // clear skill highlights
+    $$(".skill").forEach(x=>x.classList.remove("active-skill"));
+    applyPortfolioFilters({ q:"", type:"all", tag:"all", skillTags:null });
+    $("#searchInput").focus();
+  });
+
+  // Search / filter inputs
+  $("#searchInput").addEventListener("input", (e)=> applyPortfolioFilters({ q: e.target.value }));
+  $("#filterType").addEventListener("change", (e)=> applyPortfolioFilters({ type: e.target.value }));
+  $("#filterTag").addEventListener("change", (e)=> applyPortfolioFilters({ tag: e.target.value }));
+
+  // =========================
+  // Keyboard shortcuts
+  // =========================
+  document.addEventListener("keydown", (e)=>{
+    if(e.key === "Escape"){
+      closeModal();
+      $("#clearFilters").click();
+    }
+    if(e.key.toLowerCase() === "t") toggleTheme();
+    if(e.key.toLowerCase() === "p") window.print();
+    if(e.key === "/"){
+      e.preventDefault();
+      $("#searchInput").focus();
+    }
+    if(["1","2","3","4","5","6"].includes(e.key)){
+      const map = { "1":"#about", "2":"#skills", "3":"#experience", "4":"#portfolio", "5":"#education", "6":"#institutions" };
+      jumpTo(map[e.key]);
+    }
+  });
+
+  // =========================
+  // Toast
+  // =========================
+  let toastEl;
+  function toast(msg){
+    if(!toastEl){
+      toastEl = document.createElement("div");
+      toastEl.style.position = "fixed";
+      toastEl.style.left = "50%";
+      toastEl.style.bottom = "18px";
+      toastEl.style.transform = "translateX(-50%)";
+      toastEl.style.zIndex = "120";
+      toastEl.style.padding = "10px 12px";
+      toastEl.style.borderRadius = "14px";
+      toastEl.style.border = "1px solid var(--border)";
+      toastEl.style.background = "rgba(0,0,0,.55)";
+      toastEl.style.backdropFilter = "blur(10px)";
+      toastEl.style.color = "white";
+      toastEl.style.fontSize = "13px";
+      toastEl.style.boxShadow = "0 14px 35px rgba(0,0,0,.35)";
+      document.body.appendChild(toastEl);
+    }
+    toastEl.textContent = msg;
+    toastEl.style.opacity = "1";
+    clearTimeout(toastEl._t);
+    toastEl._t = setTimeout(()=> toastEl.style.opacity = "0", 1500);
+  }
+
+  // =========================
+  // Utils
+  // =========================
+  function escapeHtml(str){
+    return String(str ?? "")
+      .replaceAll("&","&amp;")
+      .replaceAll("<","&lt;")
+      .replaceAll(">","&gt;")
+      .replaceAll('"',"&quot;")
+      .replaceAll("'","&#039;");
+  }
+
+  function iconGradient(seed=1){
+    // Deterministic gradient based on seed (no external libs).
+    const a = (seed * 57) % 360;
+    const b = (a + 70) % 360;
+    const c = (b + 70) % 360;
+    const g = `background: linear-gradient(135deg, hsla(${a},92%,62%,.95), hsla(${b},92%,58%,.55)); border:1px solid rgba(255,255,255,.18);`;
+    const glow = `box-shadow: 0 10px 22px rgba(0,0,0,.22);`;
+    return g + glow;
+  }
+
+  // =========================
+  // Init
+  // =========================
+  (function init(){
+    // theme
+    const saved = localStorage.getItem(THEME_KEY);
+    setTheme(saved || "dark");
+
+    renderHeader();
+    renderChips();
+    renderQuickFacts();
+    renderContacts();
+    renderSkills();
+    renderExperience();
+    renderEducation();
+    renderInstitutions();
+
+    buildFilterOptions();
+    applyPortfolioFilters({ q:"", type:"all", tag:"all", skillTags:null });
+
+    // open section if hash exists
+    if(location.hash) jumpTo(location.hash);
+
+    // close modal on hash change (optional)
+    window.addEventListener("hashchange", ()=> closeModal());
+  })();
+</script>
+</body>
+</html>
