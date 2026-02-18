@@ -681,7 +681,8 @@
       <button class="pill" data-jump="#portfolio">Portfolio <span class="kbd">4</span></button>
       <button class="pill" data-jump="#education">Education <span class="kbd">5</span></button>
       <button class="pill" data-jump="#availability">Availability <span class="kbd">6</span></button>
-      <button class="pill" data-jump="#institutions">Clients <span class="kbd">7</span></button>
+      <button class="pill" data-jump="#personal">Interests <span class="kbd">7</span></button>
+      <button class="pill" data-jump="#institutions">Clients <span class="kbd">8</span></button>
     </div>
   </div>
 
@@ -811,7 +812,7 @@
 
     <footer>
       <div>© <span id="year"></span> <strong>Ombeni Aidani Uhahula</strong> — Curriculum Vitae</div>
-      <div>Keyboard: <code>1-7</code> sections • <code>/</code> search • <code>T</code> theme • <code>P</code> print</div>
+      <div>Keyboard: <code>1-8</code> sections • <code>/</code> search • <code>T</code> theme • <code>P</code> print</div>
     </footer>
   </main>
 
@@ -1339,6 +1340,25 @@
     `;
   }
 
+  function renderPersonal(){
+    const data = CV.personal;
+
+    // Soft skills
+    const ssEl = $("#softSkillsWrap");
+    ssEl.innerHTML = `<h3 style="margin:0 0 12px; font-size:13px; text-transform:uppercase; letter-spacing:.8px; color:var(--faint);">Soft Skills</h3>
+      <div class="interest-items">${data.softSkills.map(s=>`<span class="soft-skill">${escapeHtml(s)}</span>`).join("")}</div>`;
+
+    // Interests
+    const intEl = $("#interestsWrap");
+    intEl.innerHTML = `<h3 style="margin:0 0 12px; font-size:13px; text-transform:uppercase; letter-spacing:.8px; color:var(--faint);">Hobbies & Interests</h3>` +
+      data.interests.map(cat => `
+        <div class="interest-category">
+          <h4>${escapeHtml(cat.category)}</h4>
+          <div class="interest-items">${cat.items.map(i=>`<span class="interest-tag">${escapeHtml(i)}</span>`).join("")}</div>
+        </div>
+      `).join("");
+  }
+
   function renderInstitutions(){
     const el = $("#institutionsWrap");
     const countEl = $("#instCount");
@@ -1566,8 +1586,8 @@
       e.preventDefault();
       $("#searchInput").focus();
     }
-    if(["1","2","3","4","5","6","7"].includes(e.key)){
-      const map = { "1":"#about", "2":"#skills", "3":"#experience", "4":"#portfolio", "5":"#education", "6":"#availability", "7":"#institutions" };
+    if(["1","2","3","4","5","6","7","8"].includes(e.key)){
+      const map = { "1":"#about", "2":"#skills", "3":"#experience", "4":"#portfolio", "5":"#education", "6":"#availability", "7":"#personal", "8":"#institutions" };
       jumpTo(map[e.key]);
     }
   });
@@ -1638,6 +1658,7 @@
     renderExperience();
     renderEducation();
     renderAvailability();
+    renderPersonal();
     renderInstitutions();
 
     buildFilterOptions();
