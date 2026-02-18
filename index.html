@@ -232,6 +232,22 @@
     @media (max-width: 900px){
       .hero-inner{grid-template-columns:1fr}
       .brand{min-width:auto}
+      .topbar-inner{
+        flex-wrap:wrap;
+        gap:8px;
+      }
+      .brand{
+        gap:10px;
+      }
+      .brand .avatar{
+        width:42px; height:42px; border-radius:12px;
+      }
+      .brand h1{font-size:12px}
+      .brand .sub{font-size:11px}
+      .actions{
+        width:100%;
+        justify-content:flex-end;
+      }
     }
 
     .tagline{
@@ -310,6 +326,46 @@
       gap:14px;
     }
     @media (max-width: 900px){.grid{grid-template-columns:1fr}}
+    /* Interests & Soft Skills */
+    .personal-grid{
+      display:grid;
+      grid-template-columns: 1fr 1fr;
+      gap:14px;
+    }
+    @media (max-width: 900px){.personal-grid{grid-template-columns:1fr}}
+    .interest-category{
+      margin-bottom:14px;
+    }
+    .interest-category:last-child{margin-bottom:0}
+    .interest-category h4{
+      margin:0 0 8px;
+      font-size:12px;
+      text-transform:uppercase;
+      letter-spacing:.8px;
+      color:var(--faint);
+    }
+    .interest-items{
+      display:flex; gap:8px; flex-wrap:wrap;
+    }
+    .interest-tag{
+      font-size:12px;
+      padding:7px 10px;
+      border-radius:999px;
+      border:1px solid var(--border);
+      background: rgba(0,0,0,.10);
+      color:var(--text);
+    }
+    [data-theme="light"] .interest-tag{background: rgba(255,255,255,.65)}
+    .soft-skill{
+      font-size:12.5px;
+      padding:8px 10px;
+      border-radius:999px;
+      border:1px solid var(--border);
+      background: rgba(255,255,255,.04);
+      color:var(--text);
+      box-shadow: 0 0 0 2px rgba(56,211,159,.14) inset;
+    }
+
     .inst-grid{
       display:grid;
       grid-template-columns: repeat(3, 1fr);
@@ -481,7 +537,9 @@
     /* Modal */
     .modal-backdrop{
       position:fixed; inset:0; z-index:80;
-      background: rgba(0,0,0,.56);
+      background: rgba(0,0,0,.72);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
       display:none;
       align-items:center;
       justify-content:center;
@@ -489,11 +547,12 @@
     }
     .modal{
       width:min(860px, 100%);
-      background: linear-gradient(180deg, rgba(255,255,255,.08), rgba(255,255,255,.04));
+      max-height: 90vh;
+      overflow-y:auto;
+      background: var(--bg);
       border:1px solid var(--border);
       border-radius: 22px;
       box-shadow: var(--shadow);
-      overflow:hidden;
       transform: translateY(6px);
       opacity:0;
       transition: .18s ease;
@@ -532,7 +591,7 @@
     .close:hover{background: var(--panel2); transform: translateY(-1px)}
     .modal-aside .mini{
       border:1px solid var(--border);
-      background: rgba(255,255,255,.04);
+      background: var(--panel2);
       border-radius: 18px;
       padding:14px;
     }
@@ -621,7 +680,8 @@
       <button class="pill" data-jump="#experience">Experience <span class="kbd">3</span></button>
       <button class="pill" data-jump="#portfolio">Portfolio <span class="kbd">4</span></button>
       <button class="pill" data-jump="#education">Education <span class="kbd">5</span></button>
-      <button class="pill" data-jump="#institutions">Clients <span class="kbd">6</span></button>
+      <button class="pill" data-jump="#availability">Availability <span class="kbd">6</span></button>
+      <button class="pill" data-jump="#institutions">Clients <span class="kbd">7</span></button>
     </div>
   </div>
 
@@ -719,6 +779,27 @@
       <div class="grid" id="educationWrap"></div>
     </section>
 
+    <!-- Availability -->
+    <section id="availability">
+      <div class="section-title">
+        <h3>Availability</h3>
+        <div class="hint" id="availStatus"></div>
+      </div>
+      <div class="item" id="availWrap"></div>
+    </section>
+
+    <!-- Interests & Soft Skills -->
+    <section id="personal">
+      <div class="section-title">
+        <h3>Interests & Soft Skills</h3>
+        <div class="hint">Beyond the code.</div>
+      </div>
+      <div class="personal-grid">
+        <div class="item" id="interestsWrap"></div>
+        <div class="item" id="softSkillsWrap"></div>
+      </div>
+    </section>
+
     <!-- Institutions -->
     <section id="institutions">
       <div class="section-title">
@@ -730,7 +811,7 @@
 
     <footer>
       <div>© <span id="year"></span> <strong>Ombeni Aidani Uhahula</strong> — Curriculum Vitae</div>
-      <div>Keyboard: <code>1-6</code> sections • <code>/</code> search • <code>T</code> theme • <code>P</code> print</div>
+      <div>Keyboard: <code>1-7</code> sections • <code>/</code> search • <code>T</code> theme • <code>P</code> print</div>
     </footer>
   </main>
 
@@ -1016,6 +1097,18 @@
       }
     ],
 
+    availability: {
+      status: "Available",
+      mode: "Remote (Preferred)",
+      location: "Dar es Salaam, Tanzania",
+      relocation: "Available for temporary on-site visits and short-term relocation for projects/tasks",
+      notes: [
+        "Open to freelance, contract, and full-time remote engagements.",
+        "Based in Dar es Salaam — can travel for site visits or on-site tasks when required.",
+        "Experienced working with distributed teams across different time zones.",
+      ]
+    },
+
     institutions: [
       { name: "KIUT", full: "Kampala International University in Tanzania", type: "University" },
       { name: "SAUT", full: "St. Augustine University of Tanzania", type: "University" },
@@ -1059,7 +1152,45 @@
       { name: "TCB", full: "Tanzania Commercial Bank — Payment Integration", type: "Banking" },
       { name: "PBZ", full: "People's Bank of Zanzibar — Payment Integration", type: "Banking" },
       { name: "MKCB", full: "Mkombozi Commercial Bank — Payment Integration", type: "Banking" },
-    ]
+    ],
+
+    personal: {
+      softSkills: [
+        "Clear Communication",
+        "Active Listener",
+        "Analytical Thinking",
+        "Problem Solving",
+        "Systems Thinking",
+        "Self-Directed & Autonomous",
+        "Attention to Detail",
+        "Adaptability",
+        "Mentoring & Knowledge Sharing",
+        "Cross-functional Collaboration",
+        "Deadline-Driven Delivery",
+      ],
+      interests: [
+        {
+          category: "Music",
+          items: ["SA House & 3-Step", "Country Hits", "Pop", "Hard Rock & Metal"],
+        },
+        {
+          category: "Movies & TV",
+          items: ["Sci-Fi", "Animations", "History & Documentaries"],
+        },
+        {
+          category: "Books & Reading",
+          items: ["Science", "History", "Human Nature", "Philosophy", "Business & Entrepreneurship", "Fintech"],
+        },
+        {
+          category: "Outdoors & Adventure",
+          items: ["Beach Walking", "Road Trips", "Nature Walking"],
+        },
+        {
+          category: "Culture",
+          items: ["African Culture & Heritage", "World History", "Anthropology"],
+        },
+      ]
+    }
   };
 
   // =========================
@@ -1190,6 +1321,22 @@
       `;
       el.appendChild(card);
     });
+  }
+
+  function renderAvailability(){
+    const a = CV.availability;
+    const el = $("#availWrap");
+    const statusEl = $("#availStatus");
+    statusEl.innerHTML = `<span style="color:var(--good)">&bull;</span> ${escapeHtml(a.status)}`;
+    el.innerHTML = `
+      <div class="kvs" style="margin-bottom:12px">
+        <div class="kv"><div class="k">Status</div><div class="v" style="color:var(--good); font-weight:600">${escapeHtml(a.status)}</div></div>
+        <div class="kv"><div class="k">Work Mode</div><div class="v">${escapeHtml(a.mode)}</div></div>
+        <div class="kv"><div class="k">Location</div><div class="v">${escapeHtml(a.location)}</div></div>
+        <div class="kv"><div class="k">On-site</div><div class="v">${escapeHtml(a.relocation)}</div></div>
+      </div>
+      <ul class="bullets">${(a.notes||[]).map(n=>`<li>${escapeHtml(n)}</li>`).join("")}</ul>
+    `;
   }
 
   function renderInstitutions(){
@@ -1419,8 +1566,8 @@
       e.preventDefault();
       $("#searchInput").focus();
     }
-    if(["1","2","3","4","5","6"].includes(e.key)){
-      const map = { "1":"#about", "2":"#skills", "3":"#experience", "4":"#portfolio", "5":"#education", "6":"#institutions" };
+    if(["1","2","3","4","5","6","7"].includes(e.key)){
+      const map = { "1":"#about", "2":"#skills", "3":"#experience", "4":"#portfolio", "5":"#education", "6":"#availability", "7":"#institutions" };
       jumpTo(map[e.key]);
     }
   });
@@ -1490,6 +1637,7 @@
     renderSkills();
     renderExperience();
     renderEducation();
+    renderAvailability();
     renderInstitutions();
 
     buildFilterOptions();
