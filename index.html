@@ -9,22 +9,29 @@
   <meta name="keywords" content="Ombeni Aidani Uhahula, Ombeni Aidani, Software Engineer, Systems Architect, Tanzania, Dar es Salaam, Go, Golang, Laravel, Filament, React, TypeScript, Kubernetes, Docker, CampusMaster, OSIM, Education ERP, Banking Integrations, Sage 300, NMB, CRDB, NBC, TCB, PBZ, Multi-tenant SaaS, PostgreSQL, DevOps" />
   <meta name="author" content="Ombeni Aidani" />
   <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://example.com/cv" />
+  <link rel="canonical" href="https://uhahula.github.io/cv/" />
+  <link rel="icon" type="image/jpeg" href="oau_profile.jpg" />
+  <link rel="apple-touch-icon" href="oau_profile.jpg" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="profile" />
   <meta property="og:title" content="Ombeni Aidani — Software Engineer & Systems Architect" />
   <meta property="og:description" content="Software Engineer building multi-tenant education platforms serving 40+ institutions, banking integrations, and production infrastructure. Go, Laravel, React, Kubernetes." />
-  <meta property="og:url" content="https://example.com/cv" />
-  <meta property="og:site_name" content="Ombeni Aidani CV" />
+  <meta property="og:url" content="https://uhahula.github.io/cv/" />
+  <meta property="og:site_name" content="Ombeni Aidani Uhahula CV" />
   <meta property="og:locale" content="en_US" />
+  <meta property="og:image" content="https://uhahula.github.io/cv/oau_profile.jpg" />
+  <meta property="og:image:alt" content="Ombeni Aidani Uhahula — Software Engineer" />
+  <meta property="og:image:width" content="400" />
+  <meta property="og:image:height" content="400" />
   <meta property="profile:first_name" content="Ombeni" />
   <meta property="profile:last_name" content="Uhahula" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Ombeni Aidani — Software Engineer & Systems Architect" />
+  <meta name="twitter:title" content="Ombeni Aidani Uhahula — Software Engineer & Systems Architect" />
   <meta name="twitter:description" content="Software Engineer building multi-tenant education platforms serving 40+ institutions, banking integrations, and production infrastructure." />
+  <meta name="twitter:image" content="https://uhahula.github.io/cv/oau_profile.jpg" />
 
   <!-- JSON-LD Structured Data -->
   <script type="application/ld+json">
@@ -33,7 +40,8 @@
     "@type": "Person",
     "name": "Ombeni Aidani Uhahula",
     "jobTitle": "Software Engineer & Systems Architect",
-    "url": "https://example.com/cv",
+    "url": "https://uhahula.github.io/cv/",
+    "image": "https://uhahula.github.io/cv/oau_profile.jpg",
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Dar es Salaam",
@@ -1375,7 +1383,8 @@
 
   $("#copyLink").addEventListener("click", async ()=>{
     try{
-      const url = location.href.split("#")[0];
+      const canonical = document.querySelector('link[rel="canonical"]');
+      const url = canonical ? canonical.href : location.href.split("#")[0];
       await navigator.clipboard.writeText(url);
       toast("Link copied.");
     }catch{
